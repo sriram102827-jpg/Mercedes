@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercedes-Benz India</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* Hero Section */
+    .hero {
+      background: url("benz1.jpg") no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      color: white;
+    }
+    .hero-content {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    /* Car Cards */
+    .car-card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    /* Features */
+    .feature-icon {
+      color: red;
+      margin-right: 10px;
+    }
+
+    /* Buttons */
+    .btn-red {
+      background-color: red;
+      color: white;
+      border: none;
+    }
+    .btn-red:hover {
+      background-color: darkred;
+    }
+
+    /* Video */
+    .video-container {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      aspect-ratio: 16/9;
+    }
+
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        height: 70vh;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Mercedes-Benz</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#models">Models</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Dealers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="display-4">The Best or Nothing</h1>
+      <p class="lead">Explore our luxury range of cars</p>
+      <a href="#" class="btn btn-outline-light btn-lg">Discover More</a>
+    </div>
+  </section>
+
+  <!-- Featured Models -->
+  <div class="container py-5" id="models">
+    <h2 class="text-center mb-4">Featured Models</h2>
+    <div class="row justify-content-center g-4">
+
+      <div class="col-md-4 col-sm-6" data-aos="fade-up">
+        <div class="card car-card shadow">
+          <img src="benz5.jpg" class="card-img-top" alt="AMG G63">
+          <div class="card-body">
+            <h5 class="card-title">Mercedes-Benz AMG G 63</h5>
+            <p class="card-text">Starting at ₹4.30 Crore</p>
+            <a href="#" class="btn btn-dark">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="card car-card shadow">
+          <img src="benz6.jpg" class="card-img-top" alt="S-Class">
+          <div class="card-body">
+            <h5 class="card-title">Mercedes-Benz S-Class</h5>
+            <p class="card-text">Starting at ₹2.49 Crore</p>
+            <a href="#" class="btn btn-dark">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="card car-card shadow">
+          <img src="benz4.jpg" class="card-img-top" alt="CLS">
+          <div class="card-body">
+            <h5 class="card-title">Mercedes-Benz CLS</h5>
+            <p class="card-text">Starting at ₹86.39 Lakhs</p>
+            <a href="#" class="btn btn-dark">Explore</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Carousel -->
+  <div id="carouselCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="2"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="benz2.jpg" class="d-block w-100" alt="Mercedes-Benz 190E">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Mercedes-Benz 190E (W201)</h5>
+          <p>The first compact executive car by Mercedes-Benz, famous for its Cosworth-developed engines.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="benz3.jpg" class="d-block w-100" alt="AMG GT">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Mercedes AMG GT</h5>
+          <p>A two-seater grand tourer coupe powered by a V8 engine and advanced 7-speed DCT.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="benz7.jpg" class="d-block w-100" alt="GLA">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Mercedes-Benz GLA</h5>
+          <p>A luxury compact crossover with premium interiors and advanced infotainment features.</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- Why Choose Us -->
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4">
+        <h2 class="fw-bold">Why People Choose Us</h2>
+        <p class="text-muted">
+          People choose Mercedes-Benz for a combination of emotional appeal, practical value, and unmatched prestige.
+        </p>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-check-circle-fill feature-icon"></i>Luxury and Prestige</li>
+          <li><i class="bi bi-check-circle-fill feature-icon"></i>Engineering Excellence</li>
+          <li><i class="bi bi-check-circle-fill feature-icon"></i>Comfort & Interior Quality</li>
+          <li><i class="bi bi-check-circle-fill feature-icon"></i>Status Symbol / Lifestyle</li>
+        </ul>
+        <a href="#" class="btn btn-red mt-3">About Us</a>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="video-container" data-aos="zoom-in">
+          <iframe src="https://www.youtube.com/embed/_XdCdrle_00" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <p>© 2025 Mercedes-Benz India. All rights reserved.</p>
+      <div>
+        <a href="#" class="text-white me-3">Privacy</a>
+        <a href="#" class="text-white me-3">Legal</a>
+        <a href="#" class="text-white">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+</html>
